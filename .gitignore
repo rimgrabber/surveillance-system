@@ -1,0 +1,94 @@
+# ---------------------------------------------------------------
+# Secrets and credentials (never commit)
+# ---------------------------------------------------------------
+secrets.h
+config.h
+credentials.*
+*.env
+.env.*
+*.pem
+*.key
+wifi_config.*
+
+# ---------------------------------------------------------------
+# Withheld code (STM32 firmware and Raspberry Pi code are not published)
+# Only the placeholder README / .gitkeep files are allowed through.
+# ---------------------------------------------------------------
+firmware/stm32/*
+!firmware/stm32/README.md
+!firmware/stm32/.gitkeep
+
+raspberry_pi/camera/*
+!raspberry_pi/camera/README.md
+!raspberry_pi/camera/.gitkeep
+
+raspberry_pi/motor_control/*
+!raspberry_pi/motor_control/README.md
+!raspberry_pi/motor_control/.gitkeep
+
+# ---------------------------------------------------------------
+# Arduino / ESP32 (Arduino IDE, PlatformIO)
+# ---------------------------------------------------------------
+build/
+*.hex
+*.elf
+*.bin
+*.eep
+*.map
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/.browse.c_cpptools*
+
+# ---------------------------------------------------------------
+# STM32CubeIDE / Eclipse (in case any project files appear)
+# ---------------------------------------------------------------
+Debug/
+Release/
+.metadata/
+.settings/
+*.launch
+*.ioc.bak
+
+# ---------------------------------------------------------------
+# Processing (3D mapping viewer)
+# ---------------------------------------------------------------
+application.*/
+out/
+*.pde.bak
+sketch.properties
+
+# ---------------------------------------------------------------
+# Python (Raspberry Pi / object-detection demo)
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# YOLO / ML model weights (large; share via release or download link)
+*.pt
+*.pth
+*.onnx
+*.weights
+*.tflite
+
+# ---------------------------------------------------------------
+# Logs and recorded scan data
+# ---------------------------------------------------------------
+*.log
+scan_data/
+*.csv.bak
+
+# ---------------------------------------------------------------
+# Editors and OS files
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
